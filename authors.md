@@ -8,12 +8,13 @@
 ## Citation
 
 Meleiro H (2026). *infoelectoral: Download Spanish Election Results*. R
-package version 1.0.3, <https://github.com/rOpenSpain/infoelectoral>.
+package version 1.0.4,
+<https://infoelectoral.spainelectoralproject.com/>.
 
     @Manual{,
       title = {infoelectoral: Download Spanish Election Results},
       author = {Héctor Meleiro},
       year = {2026},
-      note = {R package version 1.0.3},
-      url = {https://github.com/rOpenSpain/infoelectoral},
+      note = {R package version 1.0.4},
+      url = {https://infoelectoral.spainelectoralproject.com/},
     }
