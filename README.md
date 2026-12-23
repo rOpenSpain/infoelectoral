@@ -7,7 +7,9 @@
 
 <!-- badges: end -->
 
-[infoelectoral](https://infoelectoral.spainelectoralproject.com/) is a R library that helps retrieve official electoral results for Spain from the Ministry of the Interior. It allows you to download the results of general, european and municipal elections of any year at the polling station and municipality level.
+[infoelectoral](https://infoelectoral.spainelectoralproject.com/) is an R package for importing electoral results published by Spain's [Ministry of the Interior](https://infoelectoral.interior.gob.es/es/inicio/). It reads results at polling station, municipality and constituency level, depending on the files available for each election.
+
+Since version 1.0.4 the package downloads the archives from a [public mirror on GitHub](https://github.com/hmeleiro/infoelectoral-mirror) because the Ministry's website challenges automated downloads. The mirror lists its current coverage and the Ministry's terms of reuse.
 
 ## Installation
 

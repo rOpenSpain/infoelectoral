@@ -9,7 +9,7 @@
 #' @keywords internal
 #'
 generate_url <- function(tipo, anno, mes, level) {
-  BASEURL <- "https://infoelectoral.interior.gob.es/estaticos/docxl/apliextr/"
+  BASEURL <- "https://raw.githubusercontent.com/hmeleiro/infoelectoral-mirror/main/files/"
   url <- paste0(BASEURL, tipo, anno, mes, "_", level, ".zip")
 
   return(url)

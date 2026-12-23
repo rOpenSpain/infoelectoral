@@ -21,8 +21,7 @@
 #' @keywords internal
 #'
 candidatos_nosenado <- function(tipo, anno, mes) {
-  urlbase <- "https://infoelectoral.interior.gob.es/estaticos/docxl/apliextr/"
-  url <- paste0(urlbase, tipo, anno, mes, "_MUNI", ".zip")
+  url <- generate_url(tipo, anno, mes, "MUNI")
   ### Descargo el fichero zip en un directorio temporal y lo descomprimo
   tempd <- tempdir(check = TRUE)
   filename <- gsub(".+/", "", url)

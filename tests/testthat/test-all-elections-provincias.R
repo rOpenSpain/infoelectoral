@@ -12,6 +12,7 @@ download_all <- function() {
     m <- fechas_elecciones$mes[i]
 
     tmp <- provincias(t, a, m)
+    expect_true(is.data.frame(tmp) && nrow(tmp) > 0, info = paste(t, a, m))
 
     data <- rbind(data, tmp)
   }
