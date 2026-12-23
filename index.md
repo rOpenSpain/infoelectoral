@@ -24,7 +24,7 @@ You can install the development version from GitHub:
 
 ``` r
 
-devtools::install_github("ropenspain/infoelectoral")
+pak::pak("ropenspain/infoelectoral")
 ```
 
 ## Overview
