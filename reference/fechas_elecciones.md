@@ -1,7 +1,7 @@
 # Election dates
 
-This dataset contains the dates of the local, general and european
-elections in Spain from 1977 to 2023.
+This dataset contains the dates of the local, general and European
+elections in Spain from 1977 to 2024.
 
 ## Usage
 
@@ -25,7 +25,7 @@ A dataset with the dates of the elections
 
   Month of the election
 
-- day:
+- dia:
 
   Day of the election
 
