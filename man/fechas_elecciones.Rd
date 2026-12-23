@@ -10,7 +10,7 @@ A dataset with the dates of the elections
   \item{tipo_eleccion}{Election level (local, general or european parliament)}
   \item{anno}{Year of the election}
   \item{mes}{Month of the election}
-  \item{day}{Day of the election}
+  \item{dia}{Day of the election}
 }
 }
 \source{
@@ -20,6 +20,6 @@ A dataset with the dates of the elections
 fechas_elecciones
 }
 \description{
-This dataset contains the dates of the local, general and european elections in Spain from 1977 to 2023.
+This dataset contains the dates of the local, general and European elections in Spain from 1977 to 2024.
 }
 \keyword{datasets}

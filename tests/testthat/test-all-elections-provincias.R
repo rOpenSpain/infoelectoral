@@ -2,7 +2,10 @@ library(dplyr)
 library(infoelectoral)
 
 download_all <- function() {
-  fechas_elecciones <- fechas_elecciones[-9, ] %>%
+  # Keep dates without a provincial ZIP out of the download test.
+  fechas_elecciones <- fechas_elecciones %>%
+    filter(!(tipo_eleccion == "europeas" &
+      paste(anno, mes, sep = "-") %in% c("1985-12", "2024-06"))) %>%
     mutate(tipo_eleccion = ifelse(tipo_eleccion == "generales", "congreso", tipo_eleccion))
 
   data <- NULL
